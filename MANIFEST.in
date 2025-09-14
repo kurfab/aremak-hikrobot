@@ -1,0 +1,23 @@
+include LICENSE
+include hikrobot/README.md
+include hikrobot/sdk/*.dll
+include hikrobot/sdk/*.so
+include hikrobot/sdk/*.dylib
+include hikrobot/sdk/*.pyd
+recursive-include hikrobot *.py
+global-exclude *.pyc
+global-exclude __pycache__
+global-exclude *.pyo
+global-exclude .git*
+prune myproject
+prune webapp
+prune staticfiles
+prune dataset
+prune fuscan_vit_model
+exclude *.exe
+exclude *.spec
+exclude *.bat
+exclude *.log
+exclude *.jpg
+exclude *.png
+exclude *.sqlite3
